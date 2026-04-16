@@ -1,0 +1,56 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "name": "Shivam Kumar",
+      "accountNumber": "ACC001",
+      "balance": 5000,
+      "transaction": [
+        {
+          "type": "credit",
+          "amount": 10000,
+          "description": "Initial deposit",
+          "date": "2024-01-01"
+        },
+        {
+          "type": "debit",
+          "amount": 5000,
+          "description": "Transfer to ACC237137",
+          "date": "2026-04-15T20:40:15.375Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Yash",
+      "accountNumber": "ACC237137",
+      "balance": 1000,
+      "transaction": [
+        {
+          "type": "credit",
+          "amount": 1000,
+          "description": "Initial Deposit",
+          "date": "2026-04-15T20:30:17.052Z"
+        },
+        {
+          "type": "credit",
+          "amount": 5000,
+          "description": "Deposit successfully",
+          "date": "2026-04-15T20:33:54.467Z"
+        },
+        {
+          "type": "credit",
+          "amount": 5000,
+          "description": "Transfered from ACC001",
+          "date": "2026-04-15T20:40:15.375Z"
+        },
+        {
+          "type": "debit",
+          "amount": 10000,
+          "description": "Deposit to account",
+          "date": "2026-04-15T20:42:14.548Z"
+        }
+      ]
+    }
+  ]
+}
